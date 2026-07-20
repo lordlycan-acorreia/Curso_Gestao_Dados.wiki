@@ -4,5 +4,6 @@
 
 **2. Se o relatório der erro de "Coluna inexistente":**
 * o Verificar no Excel se o nome da coluna foi alterado.
+
 • Alterações sem documentação é uma bomba-relógio. Apenas com estas
 práticas existirá responsabilidade pela estabilidade da Organização.
