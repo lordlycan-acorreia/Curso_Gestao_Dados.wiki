@@ -1,0 +1,1 @@
+Alerta ativado quando cobertura < 10 dias
