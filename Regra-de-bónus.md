@@ -1,0 +1,1 @@
+Regra de bónus: Atingir 100% da meta dispara o medidor Verde
