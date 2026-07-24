@@ -1,0 +1,1 @@
+Protocolo de Segurança: Ninguém vê dados de outras regiões.
